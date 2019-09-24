@@ -7,7 +7,8 @@
 
 #### Artifacts
 * `ShadowsocksR-netcore.zip` 
-    * 需要安装 [.NET Core 3.0 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0)
+    * 需要安装 [.NET Core 3.0 Desktop Runtime](https://dotnet.microsoft.com/download)
+	* 需要安装 [.NET Core 3.0 Runtime](https://dotnet.microsoft.com/download)
     * 文件小
 
 * `ShadowsocksR-net48.zip` 
