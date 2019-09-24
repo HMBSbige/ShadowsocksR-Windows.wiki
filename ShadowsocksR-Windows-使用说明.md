@@ -51,7 +51,7 @@
 netsh winhttp import proxy source=ie
 ```
 
-#### 多实例
+#### 多实例（不推荐）
 
 如果想使用其它工具如 [SwitchyOmega] 管理多个服务器，可以启动多个 ShadowsocksR。
 为了避免配置产生冲突，把 ShadowsocksR 复制到一个新目录里，**并给它设置一个新的本地端口**。
