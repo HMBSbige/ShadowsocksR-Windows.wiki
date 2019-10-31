@@ -19,6 +19,8 @@
 
 **运行文件夹内 clean.cmd 即可清理释放的文件** 
 
+**不推荐日常使用** 
+
 * `ShadowsocksR-netcore-win32.zip`
     * 无需额外安装任何运行时
     * 文件大
