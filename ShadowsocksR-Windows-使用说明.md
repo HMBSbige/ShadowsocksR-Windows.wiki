@@ -9,27 +9,15 @@
 
 #### Artifacts
 * `ShadowsocksR-netcore.zip` 
-    * 需要安装 [.NET Core 3.0 Desktop Runtime](https://dotnet.microsoft.com/download)
-	* 需要安装 [.NET Core 3.0 Runtime](https://dotnet.microsoft.com/download)
-    * 文件小
+    * 需要安装 [.NET Core 3.0 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet-core/3.0/runtime)
+	* 需要安装 [.NET Core 3.0 Runtime](https://dotnet.microsoft.com/download/dotnet-core/3.0/runtime)
 
 * `ShadowsocksR-net48.zip` 
     * 需要安装 [.NET Framework 4.8 Runtime](https://dotnet.microsoft.com/download/thank-you/net48-offline) （Windows 10 1903 以上自带）
-    * 文件小
 
-**以下版本首次运行会在 `%temp%\.net\ShadowsocksR\` 释放运行库，若有各种清理软件、Windows 更新等误删则会造成运行出错，删除该目录下的所有文件即可重新释放**
-
-**运行文件夹内 clean.cmd 即可清理释放的文件** 
-
-**不推荐日常使用** 
-
+**以下版本为便携版本，自带所有运行库** 
 * `ShadowsocksR-netcore-win32.zip`
-    * 无需额外安装任何运行时
-    * 文件大
-
 * `ShadowsocksR-netcore-win64.zip`
-    * 无需额外安装任何运行时
-    * 文件大
 
 #### 基本使用
 
