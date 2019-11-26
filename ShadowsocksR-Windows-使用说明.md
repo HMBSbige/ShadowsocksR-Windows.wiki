@@ -16,8 +16,8 @@
     * 需要安装 [.NET Framework 4.8 Runtime](https://dotnet.microsoft.com/download/thank-you/net48-offline) （Windows 10 1903 以上自带）
 
 **以下版本为便携版本，自带所有运行库** 
-* `ShadowsocksR-netcore-win32.zip`
-* `ShadowsocksR-netcore-win64.zip`
+* `ShadowsocksR-Portable-Win32.zip`
+* `ShadowsocksR-Portable-Win64.zip`
 
 #### 基本使用
 
