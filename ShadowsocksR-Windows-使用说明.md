@@ -1,11 +1,8 @@
-[![](https://github.com/HMBSbige/ShadowsocksR-Windows/workflows/.NET%20Build/badge.svg)](https://github.com/HMBSbige/ShadowsocksR-Windows/actions)
-
-[![Build Status]][Appveyor]
+[![](https://github.com/HMBSbige/ShadowsocksR-Windows/workflows/GitHub%20CI/badge.svg)](https://github.com/HMBSbige/ShadowsocksR-Windows/actions)
 
 #### 下载
 
 * [latest release]
-* [nightly build]
 
 #### Artifacts
 * `ShadowsocksR-netcore.zip` 
@@ -41,10 +38,7 @@ netsh winhttp import proxy source=ie
 如果想使用其它工具如 [SwitchyOmega] 管理多个服务器，可以启动多个 ShadowsocksR。
 为了避免配置产生冲突，把 ShadowsocksR 复制到一个新目录里，**并给它设置一个新的本地端口**。
 
-[Appveyor]:       https://ci.appveyor.com/project/HMBSbige/shadowsocksr-windows
-[Build Status]:   https://ci.appveyor.com/api/projects/status/b9jgwdfvn20ithj1/branch/master?svg=true
 [latest release]: https://github.com/HMBSbige/ShadowsocksR-Windows/releases
-[nightly build]: https://ci.appveyor.com/project/HMBSbige/shadowsocksr-windows/branch/master/artifacts
 [SwitchyOmega]:  https://github.com/FelisCatus/SwitchyOmega
 [服务器]:        https://github.com/shadowsocks/shadowsocks/wiki/Ports-and-Clients#linux--server-side
 [GFWList]:        https://github.com/gfwlist/gfwlist
