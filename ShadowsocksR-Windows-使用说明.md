@@ -6,7 +6,7 @@
 
 #### Artifacts
 * `ShadowsocksR.7z` 
-    * 需要安装 [.NET 5.0 Runtime](https://aka.ms/dotnet/5.0/windowsdesktop-runtime-win-x64.exe)
+    * 需要安装 [.NET 6.0 Runtime](https://aka.ms/dotnet/6.0/windowsdesktop-runtime-win-x64.exe)
 
 * **推荐**以下版本自带所有运行库
 * `ShadowsocksR-Win32.7z`
